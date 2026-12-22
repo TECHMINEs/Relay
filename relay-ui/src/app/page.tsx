@@ -118,7 +118,7 @@ relay_demo_estimated_tokens_total ${counters.estimatedTokens}`;
       <header className="border-b border-line bg-black/85 px-4 py-4 sm:px-6 lg:px-10">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-5">
           <div className="flex items-center gap-3">
-            <Image src="/Relay/logo-mark.svg" alt="Relay logo" width={48} height={48} className="h-12 w-12" unoptimized priority />
+            <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/logo-mark.svg`} alt="Relay logo" width={48} height={48} className="h-12 w-12" unoptimized priority />
             <div>
               <h1 className="font-display text-2xl font-bold uppercase leading-none text-white">Re<span className="text-[#FF2626]">lay</span></h1>
               <p className="mt-1 font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF2626]">By TECHMINES</p>
@@ -171,7 +171,7 @@ relay_demo_estimated_tokens_total ${counters.estimatedTokens}`;
                     </label>
                   </div>
                 </fieldset>
-                <button type="button" onClick={runWalkthrough} disabled={running || !prompt.trim()} className="action-button mt-6 flex min-h-12 w-full items-center justify-center gap-2 px-5 py-3 font-display text-sm font-bold uppercase text-black disabled:cursor-not-allowed disabled:opacity-50">
+                <button type="button" onClick={runWalkthrough} disabled={running || !prompt.trim()} className="tm-btn tm-btn--solid mt-6 min-h-12 w-full">
                   <Play className="h-4 w-4" aria-hidden="true" />{running ? "Running simulation..." : "Run sample request"}
                 </button>
                 <p className="mt-3 text-xs text-dim">No prompt leaves this browser. No API key or model is used.</p>

@@ -112,7 +112,7 @@ npm install
 npm run dev
 ```
 
-The console is a self-contained walkthrough and does not call the gateway. Use the `curl` examples above to exercise the real API, and Prometheus or Grafana from the full stack to inspect live metrics.
+The console is a self-contained walkthrough and does not call the gateway. `npm run dev` serves it at `/`; `npm run build` makes the GitHub Pages export for `/Relay`. Use the `curl` examples above to exercise the real API, and Prometheus or Grafana from the full stack to inspect live metrics.
 
 **Tests and load:**
 

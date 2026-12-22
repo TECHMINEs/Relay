@@ -21,10 +21,12 @@ const fontMono = localFont({ src: [
   { path: "./fonts/jetbrains-700.ttf", weight: "700" },
 ], variable: "--font-jetbrains", display: "swap" });
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const metadata: Metadata = {
   title: "Relay — LLM Gateway Console",
   description: "Interactive browser walkthrough of Relay's request routing and provider fallback.",
-  icons: { icon: { url: "/Relay/logo-mark.svg", type: "image/svg+xml" }, apple: "/Relay/apple-touch-icon.png" },
+  icons: { icon: { url: `${basePath}/logo-mark.svg`, type: "image/svg+xml" }, apple: `${basePath}/apple-touch-icon.png` },
 };
 
 export default function RootLayout({
