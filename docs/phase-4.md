@@ -23,7 +23,7 @@ Phase 4 wires the gateway into the Prometheus/Grafana observability stack. Every
 | `internal/metrics/logger.go` | Added `WithDropCounter(prometheus.Counter)` so the async logger increments a real Prometheus counter on drops |
 | `internal/api/handler.go` | Injects model name into context bag; records `relay_tokens_total` after a successful chat completion; exposes `GET /metrics` via `promhttp.HandlerFor` |
 | `cmd/relay/main.go` | Creates a `prometheus.Registry`, registers Go + process collectors, creates `metrics.Metrics`, wires everything through; starts `pollBreakerStates` goroutine |
-| `deploy/docker-compose.yml` | Added `prom/prometheus:v2.53.0` and `grafana/grafana:11.1.0` services |
+| `docker-compose.yml` | Added `prom/prometheus:v2.53.0` and `grafana/grafana:11.1.0` services |
 
 ---
 

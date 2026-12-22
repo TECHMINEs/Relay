@@ -59,7 +59,7 @@ Phase 1 establishes the foundational layer of Relay: a high-throughput, OpenAI-c
 - Defaults to sensible values for local development and container deployments.
 - Validates constraints (e.g., error rate bounds, min/max latency invariants) at startup.
 
-### 5. Deployment Setup (`deploy/docker-compose.yml`, `deploy/Dockerfile`)
+### 5. Deployment Setup (`docker-compose.yml`, `Dockerfile`)
 - Multi-stage Docker build producing an alpine-based scratch binary (`relay`).
 - Docker Compose configuration orchestrating:
   - `relay`: Port 8080 (the gateway)
