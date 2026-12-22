@@ -10,6 +10,9 @@ const nextConfig = {
     unoptimized: true,
   },
   reactStrictMode: true,
+  // Keep `next dev` from writing its own notes file into the repo
+  agentRules: false,
+  experimental: { agentUpgrade: false },
 };
 
 export default nextConfig;

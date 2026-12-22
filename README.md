@@ -8,7 +8,7 @@
 
 [![Relay CI](https://github.com/TECHMINEs/Relay/actions/workflows/go.yml/badge.svg)](https://github.com/TECHMINEs/Relay/actions/workflows/go.yml)
 ![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)
 ![Redis](https://img.shields.io/badge/Redis-7-DC382D?logo=redis&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?logo=postgresql&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-metrics-E6522C?logo=prometheus&logoColor=white)
@@ -63,7 +63,7 @@ flowchart LR
 ## Tech Stack
 
 - **Gateway:** Go 1.26, chi v5, pgx v5 (Postgres), go-redis v9, prometheus/client_golang
-- **Console:** Next.js 14, React 18, TypeScript (strict), Tailwind CSS, lucide-react
+- **Console:** Next.js 16, React 19, TypeScript (strict), Tailwind CSS, lucide-react
 - **Infrastructure:** Docker Compose (gateway, Postgres with pgvector, Redis, Ollama, Prometheus, Grafana)
 - **Quality:** `go vet`, staticcheck and race-enabled tests in GitHub Actions; k6 load and chaos tests
 
